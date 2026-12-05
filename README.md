@@ -18,6 +18,19 @@
 
 <table align="center">
   <tr>
+    <td colspan="2" valign="top">
+      <p><img src="https://img.shields.io/badge/TEAM%20PROJECT-B23A1D?style=flat-square&amp;logo=gitlab&amp;logoColor=white" alt="Team project"></p>
+      <h3>TYMO · Workspace and Time Tracking</h3>
+      <p>A team-built web app for managing shared workspaces, members, clients, and projects. Users can log time in a timesheet, organize entries with tags, and receive notifications.</p>
+      <p><code>React</code> <code>Django REST Framework</code> <code>PostgreSQL</code> <code>Celery</code> <code>Redis</code></p>
+      <p>
+        <a href="https://gitlab.com/appdevelopers-group/mergetest"><strong>View on GitLab ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://gitlab.com/appdevelopers-group/mergetest/-/tree/develope">Browse source ↗</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p><img src="https://img.shields.io/badge/REST%20API-1D4ED8?style=flat-square" alt="REST API"></p>
       <h3>Task Manager API</h3>
@@ -86,4 +99,3 @@
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MehdiTayefi&amp;theme=github" alt="Top languages across public repositories" width="49%">
   </picture>
 </p>
-
